@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://k4as.shop/3/rd.php?url=/o/gSx5zVXz");
+  window.location.replace("https://smotrim-filmix.xyz/Ses-2026-K8nf");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
